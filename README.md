@@ -5,9 +5,7 @@
 <a href="https://arxiv.org/pdf/2611.02988">
 <img src='https://img.shields.io/badge/Paper-Arxiv-orange' alt='Paper PDF'></a>
 <a href="https://huggingface.co/Jiaha0Hu4ng/MindNext-7B">
-<img src='https://img.shields.io/badge/Model-HuggingFace-yellow' alt='Model'></a>
-<a href='https://huggingface.co/datasets/Jiaha0Hu4ng/EmoWorld-130K'">
-<img src='https://img.shields.io/badge/Dataset-HuggingFace-yellow' alt='Dataset'></a>
+<img src='https://img.shields.io/badge/Model-HuggingFace-yellow' alt='MindNext-7B'></a>
 
 </div>
 
